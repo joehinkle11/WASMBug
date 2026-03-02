@@ -1,0 +1,1 @@
+swiftly run swift run -c release --swift-sdk swift-6.2.4-RELEASE_wasm 
